@@ -7,8 +7,14 @@ To solve the lab, determine the number of columns returned by the query by perfo
 
 Using Burp Suite to intercept and modify the request that sets the product category filter.
 
+![image](https://github.com/RahulMMenon011/Web_Security/assets/140642506/22230d5e-71a3-4e30-b0f4-71d7045f3c1a)
+
+Initialy gave the payload `+UNION+SELECT+NULL,NULL--`
+
+we got the internal error
+
 ![image](https://github.com/RahulMMenon011/Web_Security/assets/140642506/e3afe77e-90c5-4a12-8a1c-249819df6ee8)
 
-the payload given here is `'+UNION+SELECT+NULL,NULL,NULL--` 
+now modified the payload to `'+UNION+SELECT+NULL,NULL,NULL--` 
 
 Only after giving three NULL values the error dissapeared,so the number of columns that are being returned by the query is 3.
